@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+:root {
+    --cor-principal: #3efb77;
+}
+
+* {
+    font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+
+
+ul>li:nth-child(even) {
+    background-color: #6ed1e8;
+}
+
+.caixa-formatada {
+    background-color: var(--cor-principal);
+    color: #528be1;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+}
